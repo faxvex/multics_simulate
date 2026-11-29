@@ -1,4 +1,4 @@
-**English** | [Русский](README.ru.md)
+**Русский** | [English](README.eng.md)
 
 # Учебный Multics (`multics_sim`)
 
